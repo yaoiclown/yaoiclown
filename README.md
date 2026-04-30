@@ -10,7 +10,7 @@
   <img src="https://komarev.com/ghpvc/?username=yaoiclown&color=382954" />
 </p>
 
-FOLLOW @yuriclown 
+FOLLOW [@yuriclown](https://github.com/yuriclown)
 
 ![](https://file.garden/ZuZ2lbGXMH8X3xdK/github%20stuff/graphic/charagraphic.webp)
 
